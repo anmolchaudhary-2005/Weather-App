@@ -1,0 +1,36 @@
+body{
+    background-image: url("./weather\ app\ image\ background.jpg");
+    background-size: cover;
+   
+     
+}
+.container{
+    text-align: center;
+    margin-top: 120px;
+    gap: 30px;
+}
+#cityInput{
+   box-shadow: 1px 1px 1px 1px #8FABD4;
+   font-size: 20px;
+
+}
+#search{
+    font-size: 20px;
+    background-color: #FCF9EA;
+}
+h1{
+     color: #FFD41D;
+     font-size: 40px;
+     
+}
+.details{
+    color: yellow;
+    font-size: 20px;
+    width: 300px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(5px);
+
+
+}
