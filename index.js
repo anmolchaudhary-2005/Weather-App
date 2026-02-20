@@ -6,7 +6,8 @@ document.querySelector("#search").addEventListener("click",()=>{
   fetch(url)
   .then(response => response.json())
   .then(data => {
-     document.querySelector(".cityInput").innerHTML="City: "+data.location.name;
+  var cityInput=document.querySelector(".cityInput")
+    cityInput.innerHTML="City: "+data.location.name;
       document.querySelector(".Temperature").innerHTML="Temperature: "+data.current.temp_f+"F";
        document.querySelector(".humidity").innerHTML="Humidity: "+data.current.humidity + "%";;
   });
